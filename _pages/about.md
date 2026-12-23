@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an economics graduate from Michigan State University specializing in data analytics. With experience in R, SQL, and Excel, I enjoy turning data into clear, useful insights, particularly in healthcare, finance, and tech. When I'm not at my computer, you can find me learning a new recipe, reading, or taking my dogs for a walk.
+I am an economics graduate from Michigan State University specializing in data analytics. With experience in R, SQL, and Excel, I enjoy turning data into clear, useful insights, particularly in healthcare, finance, and tech. When I'm not at my computer, you can find me learning a new recipe, reading, or taking my dogs on a walk.
 
 My work
 =======
